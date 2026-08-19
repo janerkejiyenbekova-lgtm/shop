@@ -1,0 +1,111 @@
+export const product ={
+  "products": [
+    {
+      "_id": "6a2fc4488975f9a4885dffa5",
+      "name": "MacBook Air M3",
+      "description": "Engil va kuchli laptop. 18 soatlik batareya.",
+      "price": 19800000,
+      "image": "https://images.unsplash.com/photo-1611186871525-4e3be15e7a7b?w=400",
+      "category": "Elektronika",
+      "stock": 5,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    },
+    {
+      "_id": "6a2fc4488975f9a4885dffa4",
+      "name": "Samsung Galaxy S24 Ultra",
+      "description": "S Pen bilan birga keluvchi premium Android telefon.",
+      "price": 11200000,
+      "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=400",
+      "category": "Elektronika",
+      "stock": 12,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    },
+    {
+      "_id": "6a2fc4488975f9a4885dffa9",
+      "name": "Levi's 501 Original Jeans",
+      "description": "Klassik ko'k jins. Har doim moda.",
+      "price": 420000,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400",
+      "category": "Kiyim",
+      "stock": 50,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    },
+    {
+      "_id": "6a2fc4488975f9a4885dffa6",
+      "name": "Sony WH-1000XM5",
+      "description": "Dunyoning eng yaxshi noise-cancelling quloqchini.",
+      "price": 3800000,
+      "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400",
+      "category": "Elektronika",
+      "stock": 20,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    },
+    {
+      "_id": "6a2fc4488975f9a4885dffaa",
+      "name": "Dyson V15 Detect",
+      "description": "Lazerli cho'tka bilan zangori changxo'r.",
+      "price": 5500000,
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400",
+      "category": "Uy-ro'zg'or",
+      "stock": 7,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    },
+    {
+      "_id": "6a2fc4488975f9a4885dffa3",
+      "name": "iPhone 15 Pro Max",
+      "description": "Apple'ning 2024 yildagi eng kuchli smartfoni. A17 Pro chip, titanium korpus.",
+      "price": 14500000,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=400",
+      "category": "Elektronika",
+      "stock": 8,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    },
+    {
+      "_id": "6a2fc4488975f9a4885dffa7",
+      "name": "Nike Air Max 270",
+      "description": "Kundalik foydalanish uchun ideal sport poyabzal.",
+      "price": 980000,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+      "category": "Sport",
+      "stock": 30,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    },
+    {
+      "_id": "6a2fc4488975f9a4885dffa8",
+      "name": "Adidas Ultraboost 23",
+      "description": "Yugurishchilarga mo'ljallangan professional poyabzal.",
+      "price": 1150000,
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400",
+      "category": "Sport",
+      "stock": 25,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-06-15T09:22:16.223Z",
+      "updatedAt": "2026-06-15T09:22:16.223Z"
+    }
+  ],
+  "total": 8,
+  "page": 1,
+  "totalPages": 1
+}
